@@ -1,1 +1,1 @@
-![AngryBigCat — To be Better](assets/midnight-terminal-boot.gif)
+![AngryBigCat — To be Better](assets/neon-coast.gif)
